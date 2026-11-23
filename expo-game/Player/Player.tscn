@@ -50,5 +50,3 @@ position = Vector2(2, 0)
 scale = Vector2(1.8799994, 1.8799994)
 sprite_frames = SubResource("SpriteFrames_7vyc4")
 animation = &"jump"
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1458727369]

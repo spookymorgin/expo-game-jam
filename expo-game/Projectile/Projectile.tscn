@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://w3t1au1jj3l6"]
+
+[ext_resource type="Script" uid="uid://xd22r80pgkwl" path="res://Projectile/Projectile.gd" id="1_eac16"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7vyc4"]
+
+[node name="Projectile" type="Area2D" unique_id=726716529]
+script = ExtResource("1_eac16")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1598122628]
+shape = SubResource("CapsuleShape2D_7vyc4")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="CollisionShape2D" unique_id=207951941]
+
+[connection signal="screen_exited" from="CollisionShape2D/VisibleOnScreenNotifier2D" to="." method="queue_free"]
