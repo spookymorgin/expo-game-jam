@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://by5lkfubd5ym5" path="res://Wall2/Wall2.tscn" id="3_ps1la"]
 [ext_resource type="Script" uid="uid://cevnhndyc1fcs" path="res://Main/projectilespawner.gd" id="4_ps1la"]
 [ext_resource type="PackedScene" uid="uid://w3t1au1jj3l6" path="res://Projectile/Projectile.tscn" id="5_6aewd"]
+[ext_resource type="PackedScene" uid="uid://bhfctvuaumvs2" path="res://PlayerUI/PlayerUI.tscn" id="6_u2i7p"]
+[ext_resource type="Script" uid="uid://ddyf38h1oi7vg" path="res://PlayerUI/PlayerUI.gd" id="7_hh5pf"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_7vyc4"]
 distance = -33.0
@@ -54,3 +56,15 @@ projectile_scene = ExtResource("5_6aewd")
 
 [node name="Timer" type="Timer" parent="Projectilespawner" unique_id=1157912031]
 autostart = true
+
+[node name="Projectile" parent="." unique_id=726716529 instance=ExtResource("5_6aewd")]
+position = Vector2(258, 175)
+
+[node name="PlayerUi" parent="." unique_id=2143291147 instance=ExtResource("6_u2i7p")]
+offset_left = 541.0
+offset_top = 10.0
+offset_right = 615.0
+offset_bottom = 33.0
+script = ExtResource("7_hh5pf")
+
+[connection signal="body_entered" from="Projectile" to="Projectile" method="_on_projectile_body_entered"]

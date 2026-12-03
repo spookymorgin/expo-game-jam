@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://w3t1au1jj3l6"]
 
 [ext_resource type="Script" uid="uid://xd22r80pgkwl" path="res://Projectile/Projectile.gd" id="1_eac16"]
+[ext_resource type="Texture2D" uid="uid://cf2es11iww8xw" path="res://Assets/BURGERENEMY.png" id="2_ghnax"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7vyc4"]
 
@@ -8,8 +9,16 @@
 script = ExtResource("1_eac16")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1598122628]
+rotation = 1.6248628
 shape = SubResource("CapsuleShape2D_7vyc4")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="CollisionShape2D" unique_id=207951941]
 
+[node name="Burgerenemy" type="Sprite2D" parent="." unique_id=1169708240]
+texture_filter = 1
+position = Vector2(2, 4)
+scale = Vector2(1.21875, 1.21875)
+texture = ExtResource("2_ghnax")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="screen_exited" from="CollisionShape2D/VisibleOnScreenNotifier2D" to="." method="queue_free"]
