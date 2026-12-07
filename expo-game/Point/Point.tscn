@@ -13,6 +13,7 @@ script = ExtResource("1_rpmnj")
 shape = SubResource("CircleShape2D_7vyc4")
 
 [node name="Starbaby" type="Sprite2D" parent="." unique_id=569549738]
+texture_filter = 1
 position = Vector2(-1, -2)
 texture = ExtResource("2_jg7vs")
 

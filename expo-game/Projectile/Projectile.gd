@@ -18,4 +18,4 @@ func _on_body_entered(body: Node2D) -> void:
 		queue_free()
 		print("hit")
 		get_tree().reload_current_scene()
-		
+		GameManager.reset_score()

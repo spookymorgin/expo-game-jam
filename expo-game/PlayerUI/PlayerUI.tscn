@@ -5,15 +5,14 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 311.0
-offset_right = -685.0
-offset_bottom = -598.0
+offset_right = -560.2
+offset_bottom = -558.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=757496525]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=1754332015]
+[node name="ScoreUI" type="Label" parent="VBoxContainer" unique_id=1754332015]
 layout_mode = 2
-text = "12345678"
 horizontal_alignment = 1

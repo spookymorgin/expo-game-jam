@@ -39,16 +39,16 @@ rotation = -1.5707964
 shape = SubResource("WorldBoundaryShape2D_b2ork")
 
 [node name="Point" parent="." unique_id=2129627461 instance=ExtResource("3_amygn")]
-position = Vector2(655, 453)
+position = Vector2(570, 289)
 
 [node name="Wall2" parent="." unique_id=1492522440 instance=ExtResource("3_ps1la")]
 position = Vector2(429, 525)
 
 [node name="Wall3" parent="." unique_id=1528069677 instance=ExtResource("3_ps1la")]
-position = Vector2(170, 376)
+position = Vector2(873, 366)
 
 [node name="Player" parent="." unique_id=77018975 instance=ExtResource("1_lxy7q")]
-position = Vector2(897, 452)
+position = Vector2(573, 442)
 
 [node name="Projectilespawner" type="Node2D" parent="." unique_id=156742857]
 script = ExtResource("4_ps1la")
@@ -58,7 +58,7 @@ projectile_scene = ExtResource("5_6aewd")
 autostart = true
 
 [node name="Projectile" parent="." unique_id=726716529 instance=ExtResource("5_6aewd")]
-position = Vector2(258, 175)
+position = Vector2(-73, 221)
 
 [node name="PlayerUi" parent="." unique_id=2143291147 instance=ExtResource("6_u2i7p")]
 offset_left = 541.0
@@ -66,5 +66,8 @@ offset_top = 10.0
 offset_right = 615.0
 offset_bottom = 33.0
 script = ExtResource("7_hh5pf")
+
+[node name="Wall4" parent="." unique_id=105540449 instance=ExtResource("3_ps1la")]
+position = Vector2(95, 167)
 
 [connection signal="body_entered" from="Projectile" to="Projectile" method="_on_projectile_body_entered"]
